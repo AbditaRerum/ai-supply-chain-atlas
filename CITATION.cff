@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "AI Supply Chain Dataset"
+type: dataset
+version: "1.0"
+date-released: "2026-12-23"
+abstract: >-
+  A hand-curated map of the physical supply chain behind AI: 284 companies from
+  mines to models and 525 supplier relationships, each labelled VERIFIED, REPORTS
+  or ESTIMATE with its source, plus the 13 chokepoints between them. A snapshot
+  of late 2026, published with the documentary "From Dirt to Intelligence".
+authors:
+  - name: "Abdita Rerum"
+license: CC-BY-4.0
+repository-code: "https://github.com/AbditaRerum/ai-supply-chain-atlas"
+keywords:
+  - supply chain
+  - semiconductors
+  - artificial intelligence
+  - data centers
